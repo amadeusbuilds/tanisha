@@ -1,0 +1,14 @@
+[
+  {
+    "id": "evt_priv_001",
+    "timestamp": "2026-09-06T11:32:10Z",
+    "source_type": "cloud_audit",
+    "event_type": "privilege_change",
+    "destination_host": "cloud-control-plane",
+    "username": "jlee@corp.example",
+    "target_account": "jlee@corp.example",
+    "privilege_from": "standard_user",
+    "privilege_to": "global_admin",
+    "raw_message": "Cloud audit: jlee@corp.example granted global_admin unexpectedly"
+  }
+]

@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0",
+  "fixture_notes": [
+    "All values are synthetic. The IPs use documentation-only address ranges.",
+    "The SSH fixture is intentionally compact with eight representative events; the 147-attempt presentation dataset can be expanded in Phase 2 or Phase 3 without changing the contract."
+  ],
+  "supported_incident_types": [
+    "brute_force",
+    "password_spraying",
+    "impossible_travel",
+    "privilege_escalation",
+    "malware_execution"
+  ],
+  "expected_detections": [
+    {
+      "dataset_id": "ssh_brute_force",
+      "expected_alert": {
+        "rule_id": "ssh_bruteforce_v1",
+        "attack_type": "brute_force",
+        "severity": "critical",
+        "risk_score_target": 94,
+        "evidence_event_ids": [
+          "evt_ssh_001",
+          "evt_ssh_002",
+          "evt_ssh_003",
+          "evt_ssh_004",
+          "evt_ssh_005",
+          "evt_ssh_006",
+          "evt_ssh_007",
+          "evt_ssh_008"
+        ],
+        "required_evidence": [
+          "Repeated failed SSH logins from one source IP",
+          "A short correlation window",
+          "A sensitive target account is involved"
+        ]
+      }
+    },
+    {
+      "dataset_id": "password_spraying",
+      "expected_alert": {
+        "rule_id": "password_spraying_v1",
+        "attack_type": "password_spraying",
+        "severity": "high",
+        "risk_score_target": 84,
+        "evidence_event_ids": [
+          "evt_spray_001",
+          "evt_spray_002",
+          "evt_spray_003",
+          "evt_spray_004",
+          "evt_spray_005"
+        ],
+        "required_evidence": [
+          "One source IP targeted multiple usernames",
+          "The failures occurred within a short window"
+        ]
+      }
+    },
+    {
+      "dataset_id": "impossible_travel",
+      "expected_alert": {
+        "rule_id": "impossible_travel_v1",
+        "attack_type": "impossible_travel",
+        "severity": "high",
+        "risk_score_target": 88,
+        "evidence_event_ids": [
+          "evt_travel_001",
+          "evt_travel_002"
+        ],
+        "required_evidence": [
+          "The same user logged in successfully from two distant locations",
+          "The time between logins is operationally impossible for the distance"
+        ]
+      }
+    },
+    {
+      "dataset_id": "suspicious_privilege_change",
+      "expected_alert": {
+        "rule_id": "privilege_change_v1",
+        "attack_type": "privilege_escalation",
+        "severity": "critical",
+        "risk_score_target": 92,
+        "evidence_event_ids": [
+          "evt_priv_001"
+        ],
+        "required_evidence": [
+          "A standard user was granted a global administrator role"
+        ]
+      }
+    },
+    {
+      "dataset_id": "malware_execution",
+      "expected_alert": {
+        "rule_id": "malware_execution_v1",
+        "attack_type": "malware_execution",
+        "severity": "critical",
+        "risk_score_target": 96,
+        "evidence_event_ids": [
+          "evt_malware_001"
+        ],
+        "required_evidence": [
+          "A process start matched the synthetic suspicious file hash",
+          "The affected endpoint and user are identified"
+        ]
+      }
+    }
+  ]
+}

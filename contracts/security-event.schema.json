@@ -1,0 +1,116 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/ai-soc-analyst/security-event.schema.json",
+  "title": "SecurityEvent",
+  "description": "The small normalized event contract shared by ingestion and detection.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "timestamp",
+    "source_type",
+    "event_type",
+    "raw_message"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^evt_[A-Za-z0-9_-]+$"
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "source_type": {
+      "type": "string",
+      "enum": [
+        "linux_auth",
+        "identity_provider",
+        "endpoint",
+        "cloud_audit"
+      ]
+    },
+    "event_type": {
+      "type": "string",
+      "enum": [
+        "ssh_login_failed",
+        "ssh_login_success",
+        "login_failed",
+        "login_success",
+        "privilege_change",
+        "process_start",
+        "malware_indicator"
+      ]
+    },
+    "source_ip": {
+      "type": "string",
+      "minLength": 1,
+      "description": "An IPv4 or IPv6 address after normalization."
+    },
+    "destination_host": {
+      "type": "string",
+      "minLength": 1
+    },
+    "username": {
+      "type": "string",
+      "minLength": 1
+    },
+    "success": {
+      "type": "boolean"
+    },
+    "source_geo": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "country_code",
+        "city",
+        "latitude",
+        "longitude"
+      ],
+      "properties": {
+        "country_code": {
+          "type": "string",
+          "pattern": "^[A-Z]{2}$"
+        },
+        "city": {
+          "type": "string",
+          "minLength": 1
+        },
+        "latitude": {
+          "type": "number",
+          "minimum": -90,
+          "maximum": 90
+        },
+        "longitude": {
+          "type": "number",
+          "minimum": -180,
+          "maximum": 180
+        }
+      }
+    },
+    "process_name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "file_hash": {
+      "type": "string",
+      "pattern": "^[A-Fa-f0-9]{64}$"
+    },
+    "privilege_from": {
+      "type": "string",
+      "minLength": 1
+    },
+    "privilege_to": {
+      "type": "string",
+      "minLength": 1
+    },
+    "target_account": {
+      "type": "string",
+      "minLength": 1
+    },
+    "raw_message": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

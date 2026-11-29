@@ -1,0 +1,36 @@
+[
+  {
+    "id": "evt_travel_001",
+    "timestamp": "2026-09-06T11:05:00Z",
+    "source_type": "identity_provider",
+    "event_type": "login_success",
+    "source_ip": "203.0.113.10",
+    "destination_host": "idp-prod",
+    "username": "analyst@corp.example",
+    "success": true,
+    "source_geo": {
+      "country_code": "US",
+      "city": "New York",
+      "latitude": 40.7128,
+      "longitude": -74.006
+    },
+    "raw_message": "Successful login for analyst@corp.example from New York, US"
+  },
+  {
+    "id": "evt_travel_002",
+    "timestamp": "2026-09-06T11:20:00Z",
+    "source_type": "identity_provider",
+    "event_type": "login_success",
+    "source_ip": "198.51.100.24",
+    "destination_host": "idp-prod",
+    "username": "analyst@corp.example",
+    "success": true,
+    "source_geo": {
+      "country_code": "SG",
+      "city": "Singapore",
+      "latitude": 1.3521,
+      "longitude": 103.8198
+    },
+    "raw_message": "Successful login for analyst@corp.example from Singapore, SG"
+  }
+]

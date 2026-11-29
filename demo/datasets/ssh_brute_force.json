@@ -1,0 +1,90 @@
+[
+  {
+    "id": "evt_ssh_001",
+    "timestamp": "2026-09-06T10:42:10Z",
+    "source_type": "linux_auth",
+    "event_type": "ssh_login_failed",
+    "source_ip": "203.0.113.56",
+    "destination_host": "prod-web-01",
+    "username": "admin",
+    "success": false,
+    "raw_message": "Failed password for admin from 203.0.113.56"
+  },
+  {
+    "id": "evt_ssh_002",
+    "timestamp": "2026-09-06T10:43:04Z",
+    "source_type": "linux_auth",
+    "event_type": "ssh_login_failed",
+    "source_ip": "203.0.113.56",
+    "destination_host": "prod-web-01",
+    "username": "admin",
+    "success": false,
+    "raw_message": "Failed password for admin from 203.0.113.56"
+  },
+  {
+    "id": "evt_ssh_003",
+    "timestamp": "2026-09-06T10:44:18Z",
+    "source_type": "linux_auth",
+    "event_type": "ssh_login_failed",
+    "source_ip": "203.0.113.56",
+    "destination_host": "prod-web-01",
+    "username": "admin",
+    "success": false,
+    "raw_message": "Failed password for admin from 203.0.113.56"
+  },
+  {
+    "id": "evt_ssh_004",
+    "timestamp": "2026-09-06T10:45:27Z",
+    "source_type": "linux_auth",
+    "event_type": "ssh_login_failed",
+    "source_ip": "203.0.113.56",
+    "destination_host": "prod-web-01",
+    "username": "admin",
+    "success": false,
+    "raw_message": "Failed password for admin from 203.0.113.56"
+  },
+  {
+    "id": "evt_ssh_005",
+    "timestamp": "2026-09-06T10:46:31Z",
+    "source_type": "linux_auth",
+    "event_type": "ssh_login_failed",
+    "source_ip": "203.0.113.56",
+    "destination_host": "prod-web-01",
+    "username": "admin",
+    "success": false,
+    "raw_message": "Failed password for admin from 203.0.113.56"
+  },
+  {
+    "id": "evt_ssh_006",
+    "timestamp": "2026-09-06T10:47:12Z",
+    "source_type": "linux_auth",
+    "event_type": "ssh_login_failed",
+    "source_ip": "203.0.113.56",
+    "destination_host": "prod-web-01",
+    "username": "admin",
+    "success": false,
+    "raw_message": "Failed password for admin from 203.0.113.56"
+  },
+  {
+    "id": "evt_ssh_007",
+    "timestamp": "2026-09-06T10:48:39Z",
+    "source_type": "linux_auth",
+    "event_type": "ssh_login_failed",
+    "source_ip": "203.0.113.56",
+    "destination_host": "prod-web-01",
+    "username": "root",
+    "success": false,
+    "raw_message": "Failed password for root from 203.0.113.56"
+  },
+  {
+    "id": "evt_ssh_008",
+    "timestamp": "2026-09-06T10:49:40Z",
+    "source_type": "linux_auth",
+    "event_type": "ssh_login_failed",
+    "source_ip": "203.0.113.56",
+    "destination_host": "prod-web-01",
+    "username": "admin",
+    "success": false,
+    "raw_message": "Failed password for admin from 203.0.113.56"
+  }
+]
